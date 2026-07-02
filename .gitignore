@@ -1,0 +1,6 @@
+*.Zone.Identifier
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+*.log
